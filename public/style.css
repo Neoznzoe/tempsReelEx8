@@ -1,0 +1,141 @@
+:root {
+  font-family: system-ui, sans-serif;
+  background: #f5f5f5;
+  color: #111;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+h1,
+ h2,
+ h3 {
+  margin-top: 0;
+}
+
+.hidden {
+  display: none;
+}
+
+.forms {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+form {
+  border: 1px solid #ccc;
+  padding: 1rem;
+  background: #fff;
+  flex: 1 1 280px;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.75rem;
+}
+
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  padding: 0.4rem;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+button {
+  padding: 0.5rem 1rem;
+  border: 1px solid #111;
+  background: #fff;
+  cursor: pointer;
+}
+
+.status {
+  margin-top: 1rem;
+  color: #b00;
+}
+
+#app header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.board {
+  border: 1px solid #ccc;
+  background: #fff;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+#items {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.item {
+  border: 1px solid #ddd;
+  padding: 0.75rem;
+  background: #fafafa;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.item strong {
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.item-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.sidebar {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.sidebar > div {
+  flex: 1 1 260px;
+  border: 1px solid #ccc;
+  padding: 1rem;
+  background: #fff;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.log-entry {
+  font-size: 0.9rem;
+  border-bottom: 1px dashed #ddd;
+  padding-bottom: 0.3rem;
+}
+
+.hint {
+  font-size: 0.85rem;
+  color: #555;
+}

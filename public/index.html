@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Temps Réel - Liste partagée</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <section id="auth-section">
+        <h1>Mini application temps réel</h1>
+        <div class="forms">
+          <form id="register-form">
+            <h2>Inscription</h2>
+            <label>Pseudo
+              <input type="text" name="username" minlength="3" maxlength="20" required />
+            </label>
+            <label>Mot de passe
+              <input type="password" name="password" minlength="6" required />
+            </label>
+            <button type="submit">Créer un compte</button>
+            <p class="hint">Pseudo alphanumérique entre 3 et 20 caractères.</p>
+          </form>
+          <form id="login-form">
+            <h2>Connexion</h2>
+            <label>Pseudo
+              <input type="text" name="username" required />
+            </label>
+            <label>Mot de passe
+              <input type="password" name="password" required />
+            </label>
+            <button type="submit">Se connecter</button>
+          </form>
+        </div>
+        <p class="status" id="auth-status"></p>
+      </section>
+      <section id="app" class="hidden">
+        <header>
+          <div>
+            <h2>Items partagés</h2>
+            <p id="welcome"></p>
+          </div>
+          <div class="monitor">
+            <p>Connexions : <span id="connection-count">0</span></p>
+            <p>Latence estimée : <span id="latency">--</span> ms</p>
+            <p>Dernier rafraîchissement : <span id="monitor-timestamp">--</span></p>
+          </div>
+        </header>
+        <section class="board">
+          <form id="item-form">
+            <label>Nouvel item
+              <input type="text" name="content" maxlength="280" placeholder="Saisir un message" required />
+            </label>
+            <button type="submit">Ajouter</button>
+          </form>
+          <ul id="items"></ul>
+        </section>
+        <section class="sidebar">
+          <div class="users">
+            <h3>Utilisateurs connectés</h3>
+            <ul id="users"></ul>
+          </div>
+          <div class="logs">
+            <h3>Logs</h3>
+            <button id="refresh-logs" type="button">Rafraîchir</button>
+            <ul id="logs"></ul>
+          </div>
+        </section>
+      </section>
+    </main>
+    <script src="app.js" defer></script>
+  </body>
+</html>
